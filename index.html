@@ -1,0 +1,176 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Praveena | Portfolio</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <!-- Header -->
+    <header id="top">
+        <nav class="navbar">
+            <h2>Praveena</h2>
+
+            <ul>
+                <li><a href="#about">About</a></li>
+                <li><a href="#education">Education</a></li>
+                <li><a href="#skills">Skills</a></li>
+                <li><a href="#projects">Projects</a></li>
+                <li><a href="#contact">Contact</a></li>
+            </ul>
+
+            <button id="themeBtn">Dark</button>
+        </nav>
+    </header>
+
+    <main>
+        <!-- Hero Section -->
+        <section class="hero">
+            <div>
+                <h1 id="greeting">Hello, I am Praveena</h1>
+                <p>
+                    B.Tech Student | Aspiring AI Developer
+                </p>
+                <p>
+                    Welcome to my personal portfolio.
+                    I am learning programming and exploring
+                    the world of technology.
+                </p>
+
+                <a href="#projects" class="btn">View Projects</a>
+                <a href="#contact" class="btn">Contact Me</a>
+            </div>
+
+            <div class="photo">
+                Your Photo
+            </div>
+        </section>
+
+        <!-- About -->
+        <section id="about">
+            <h2>About Me</h2>
+            <p>
+                I am a B.Tech student interested in technology,
+                artificial intelligence and web development.
+                I enjoy learning new skills and building projects.
+            </p>
+
+            <div class="interests">
+                <span>Coding</span>
+                <span>Music</span>
+                <span>Cricket</span>
+            </div>
+        </section>
+
+        <!-- Education -->
+        <section id="education">
+            <h2>Education</h2>
+
+            <table>
+                <tr>
+                    <th>Course</th>
+                    <th>Institute</th>
+                    <th>Year</th>
+                </tr>
+                <tr>
+                    <td>B.Tech CSE</td>
+                    <td>Your College Name</td>
+                    <td>2023 - 2027</td>
+                </tr>
+                <tr>
+                    <td>Intermediate</td>
+                    <td>Your College Name</td>
+                    <td>2021 - 2023</td>
+                </tr>
+                <tr>
+                    <td>SSC</td>
+                    <td>Your School Name</td>
+                    <td>2021</td>
+                </tr>
+            </table>
+        </section>
+
+        <!-- Skills -->
+        <section id="skills">
+            <h2>Skills</h2>
+
+            <div class="skills-grid">
+                <div>HTML</div>
+                <div>CSS</div>
+                <div>JavaScript</div>
+                <div>Git</div>
+                <div>Python</div>
+                <div>SQL</div>
+            </div>
+        </section>
+
+        <!-- Projects -->
+        <section id="projects">
+            <h2>Projects</h2>
+
+            <div class="projects-grid">
+
+                <article class="project-card">
+                    <div class="project-image">Screenshot</div>
+                    <h3>Personal Portfolio</h3>
+                    <p>My first website using HTML and CSS.</p>
+                    <a href="#contact">View Project</a>
+                </article>
+
+                <article class="project-card">
+                    <div class="project-image">Screenshot</div>
+                    <h3>AI Project</h3>
+                    <p>A project exploring artificial intelligence.</p>
+                    <a href="#contact">View Project</a>
+                </article>
+
+                <article class="project-card">
+                    <div class="project-image">Screenshot</div>
+                    <h3>Web Project</h3>
+                    <p>A simple project using web technologies.</p>
+                    <a href="#contact">View Project</a>
+                </article>
+
+            </div>
+        </section>
+
+        <!-- Contact -->
+        <section id="contact">
+            <h2>Contact</h2>
+
+            <div class="contact-container">
+                <form id="contactForm">
+                    <input type="text" placeholder="Name" required>
+                    <input type="email" placeholder="Email" required>
+                    <textarea placeholder="Message" required></textarea>
+                    <button type="submit">Send</button>
+                    <p id="formMessage"></p>
+                </form>
+
+                <iframe
+                    src="https://www.google.com/maps?q=Nuzvid&output=embed"
+                    title="Campus map"
+                    loading="lazy">
+                </iframe>
+            </div>
+
+            <div class="social-links">
+                <a href="https://github.com/" target="_blank">GitHub</a>
+                <a href="https://linkedin.com/" target="_blank">LinkedIn</a>
+                <a href="mailto:yourmail@example.com">Email</a>
+            </div>
+        </section>
+    </main>
+
+    <!-- Footer -->
+    <footer>
+        <p>© <span id="year"></span> Praveena | All Rights Reserved</p>
+        <a href="#top">Back to top</a>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
